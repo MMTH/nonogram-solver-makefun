@@ -14,3 +14,11 @@ MRV branching, then a row-by-row DFS portfolio over the four flip
 orientations; falls back to the propagated partial grid so every instance
 is always answered in format. All budgets are counted in work (search
 nodes), never wall-clock time, so runs are deterministic.
+
+## Live badges
+
+![make.fun bounty](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)
+![live rank](https://make.fun/badge/nonogram-solver-01-run-20261202/MMTH/nonogram-solver-makefun/rank.svg)
+![live reward](https://make.fun/badge/nonogram-solver-01-run-20261202/MMTH/nonogram-solver-makefun/reward.svg)
+
+Competition: [Build the best nonogram solver](https://make.fun/bounty/nonogram-solver-01-run-20261202)
